@@ -1,0 +1,10 @@
+name: ara3262
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Basketry Stock Keeper — tracks willow rod bundle stock cover, reorder point and order size for a basketry workshop (ARA 3262, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3262:
+    main: src/main.cr
